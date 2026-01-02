@@ -1,4 +1,4 @@
-package com.hiddencreek.invoices.extract;
+package com.hiddencreek.invoiceautomation.extract;
 
 import org.apache.pdfbox.text.PDFTextStripper;
 import org.apache.pdfbox.text.TextPosition;

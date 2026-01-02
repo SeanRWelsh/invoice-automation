@@ -1,7 +1,7 @@
-package com.hiddencreek.invoices;
+package com.hiddencreek.invoiceautomation.model;
 
 import java.util.List;
-import com.hiddencreek.invoices.extract.PositionAwareTextStripper;
+import com.hiddencreek.invoiceautomation.extract.PositionAwareTextStripper;
 
 
 public class LineItem{

@@ -1,7 +1,7 @@
-package com.hiddencreek.invoices;
+package com.hiddencreek.invoiceautomation;
 
-import com.hiddencreek.invoices.extract.PositionAwareTextStripper;
-import com.hiddencreek.invoices.Invoice;
+import com.hiddencreek.invoiceautomation.extract.PositionAwareTextStripper;
+import com.hiddencreek.invoiceautomation.model.Invoice;
 import org.apache.pdfbox.pdmodel.PDDocument;
 import org.apache.pdfbox.Loader;
 

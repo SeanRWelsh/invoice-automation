@@ -1,10 +1,10 @@
-package com.hiddencreek.invoices;
+package com.hiddencreek.invoiceautomation.model;
 
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Collections;
-import com.hiddencreek.invoices.LineItem;
-import com.hiddencreek.invoices.extract.PositionAwareTextStripper;
+import com.hiddencreek.invoiceautomation.model.LineItem;
+import com.hiddencreek.invoiceautomation.extract.PositionAwareTextStripper;
 
 
 public class Invoice{
